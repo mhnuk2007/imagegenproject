@@ -1,17 +1,7 @@
-
-# Compiled class file
+# =========================
+# Java / Maven
+# =========================
 *.class
-
-# Log file
-*.log
-
-# BlueJ files
-*.ctxt
-
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
-
-# Package Files #
 *.jar
 *.war
 *.nar
@@ -20,11 +10,41 @@
 *.tar.gz
 *.rar
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+# Maven target directory
+/target/
+
+# =========================
+# Logs
+# =========================
+*.log
 hs_err_pid*
 
+# =========================
+# IDEs
+# =========================
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Eclipse
 .classpath
 .project
-.settings
-target
+.settings/
+
+# VS Code
+.vscode/
+
+# =========================
+# OS files
+# =========================
 .DS_Store
+Thumbs.db
+
+# =========================
+# Spring Boot / Config
+# =========================
+# Don’t commit sensitive configs or local env files
+application.properties
+application.yml
+.env
